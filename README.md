@@ -1,7 +1,7 @@
 # Geonyoung Shin
 
 <details name="lang">
-<summary><b>한국어</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="images/ko-dark.svg"><img src="images/ko-light.svg" alt="한국어" width="144" height="44" align="absmiddle"></picture></summary>
 <br>
 
 백엔드 엔지니어 신건영입니다. 본인확인, 결제, 급여처럼 틀리면 안 되는 시스템을 주로 다룹니다.
@@ -28,7 +28,7 @@
 </details>
 
 <details name="lang" open>
-<summary><b>English</b></summary>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="images/en-dark.svg"><img src="images/en-light.svg" alt="English" width="144" height="44" align="absmiddle"></picture></summary>
 <br>
 
 Backend engineer. I work on systems that have to be right: identity verification, payments and payroll.
