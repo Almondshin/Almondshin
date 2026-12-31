@@ -18,7 +18,7 @@ This work belongs to my employers, so the code is not public.
 
 ## Things I have shipped
 
-- **[iLogbook](https://ilogbook.app)**: a private family photo and video album app, live on the [App Store](https://apps.apple.com/kr/app/id6843250947). I did the planning, design, server, web, iOS app and release. SvelteKit, TypeScript, Swift
+- **[iLogbook](https://ilogbook.app)**: a private family photo and video album app, live on the [App Store](https://apps.apple.com/app/id6843250947) and [Google Play](https://play.google.com/store/apps/details?id=app.ilogbook.android). I did the planning, design, server, web, iOS and Android apps, and both releases. SvelteKit, TypeScript, Swift, Java
 - **[lvtest](https://agensi.io/skills/developer-level-test-resume-based-mock-tech-interview)**: a developer level test that interviews you on your own resume and grades seven skill areas from 1 to 5. Python, MCP
 
 ## Stack
@@ -48,5 +48,5 @@ This work belongs to my employers, so the code is not public.
 
 ### 직접 만들어 출시한 것
 
-- **[아이로그북](https://ilogbook.app)**: 가족이 함께 보는 비공개 사진·영상 앨범 앱입니다. 기획과 디자인부터 서버, 웹, iOS 앱 개발, [App Store](https://apps.apple.com/kr/app/id6843250947) 출시까지 직접 했습니다.
+- **[아이로그북](https://ilogbook.app)**: 가족이 함께 보는 비공개 사진·영상 앨범 앱입니다. 기획과 디자인부터 서버, 웹, iOS·Android 앱 개발, [App Store](https://apps.apple.com/kr/app/id6843250947)와 [Google Play](https://play.google.com/store/apps/details?id=app.ilogbook.android) 출시까지 직접 했습니다.
 - **[lvtest](https://agensi.io/skills/developer-level-test-resume-based-mock-tech-interview)**: 이력서를 바탕으로 질문하고 7개 역량을 1~5점으로 평가하는 개발자 레벨테스트입니다.
