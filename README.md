@@ -1,4 +1,12 @@
-# Geonyoung Shin
+<p align="center">
+<picture><source media="(prefers-reduced-motion: reduce) and (max-width: 640px) and (prefers-color-scheme: dark)" srcset="images/still-mobile-dark.svg"><source media="(prefers-reduced-motion: reduce) and (max-width: 640px)" srcset="images/still-mobile-light.svg"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="images/still-dark.svg"><source media="(prefers-reduced-motion: reduce)" srcset="images/still-light.svg"><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="images/banner-mobile-dark.svg"><source media="(max-width: 640px)" srcset="images/banner-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="images/banner-dark.svg"><img src="images/banner-light.svg" alt="Geonyoung Shin · Backend Engineer · Identity Verification · Payments · Payroll / 신건영 · 백엔드 엔지니어 · 본인확인 · 결제 · 급여" width="100%"></picture>
+</p>
+
+<p align="center">
+<a href="https://github.com/Almondshin/ilogbook-showcase"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="images/ilogbook-mobile-dark.svg"><source media="(max-width: 640px)" srcset="images/ilogbook-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="images/ilogbook-dark.svg"><img src="images/ilogbook-light.svg" alt="iLogbook — Private family photo album · iOS, Android / 가족만 보는 사진 앨범"></picture></a>
+<a href="https://github.com/Almondshin/lvtest-showcase"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="images/lvtest-mobile-dark.svg"><source media="(max-width: 640px)" srcset="images/lvtest-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="images/lvtest-dark.svg"><img src="images/lvtest-light.svg" alt="lvtest — Developer level test based on your resume / 이력서 기반 개발자 레벨 테스트"></picture></a>
+<a href="https://github.com/Almondshin/payment-error-guide"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="images/payment-mobile-dark.svg"><source media="(max-width: 640px)" srcset="images/payment-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="images/payment-dark.svg"><img src="images/payment-light.svg" alt="Payment Error Guide — From an error log to next steps / 결제 오류 로그로 원인과 조치 확인"></picture></a>
+</p>
 
 <details name="lang">
 <summary><picture><source media="(prefers-color-scheme: dark)" srcset="images/ko-dark.svg"><img src="images/ko-light.svg" alt="한국어" width="144" height="44" align="absmiddle"></picture></summary>
@@ -52,11 +60,10 @@ This work belongs to my employers, so the code is not public.
 - **[iLogbook](https://ilogbook.app)**: a private family photo and video album app, live on the [App Store](https://apps.apple.com/app/id6843250947) and [Google Play](https://play.google.com/store/apps/details?id=app.ilogbook.android). I did the planning, design, server, web, iOS and Android apps, and both releases. SvelteKit, TypeScript, Swift, Java
 - **[lvtest](https://agensi.io/skills/developer-level-test-resume-based-mock-tech-interview)**: a developer level test that interviews you on your own resume and grades seven skill areas from 1 to 5. Python, MCP
 
+</details>
+
 ## Stack
 
-- **Backend:** Java 11/17, Spring Boot, Spring MVC, JPA, QueryDSL, MyBatis
-- **Data and messaging:** MariaDB, Redis, Kafka
-- **Reliability and testing:** Resilience4j, ShedLock, ELK, JUnit 5
-- **Also use:** TypeScript, React, Python
-
-</details>
+<p align="center">
+<picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="images/stack-mobile-dark.svg"><source media="(max-width: 640px)" srcset="images/stack-mobile-light.svg"><source media="(prefers-color-scheme: dark)" srcset="images/stack-dark.svg"><img src="images/stack-light.svg" alt="기술 스택 / Stack — Java 11/17 · Spring Boot · Spring MVC · JPA · QueryDSL · MyBatis · MariaDB · Redis · Kafka · Resilience4j · ShedLock · ELK · JUnit 5 · TypeScript · React · Python" width="100%"></picture>
+</p>
